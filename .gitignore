@@ -1,0 +1,4 @@
+# notatki robocze wykonawcy (nie publikować)
+.superpowers/
+# pliki systemowe macOS
+.DS_Store

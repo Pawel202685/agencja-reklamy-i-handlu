@@ -1,0 +1,458 @@
+<section class="page-hero" id="start">
+{{logo class="page-hero__mark"}}
+<div class="container page-hero__grid">
+<div>
+<nav aria-label="Ścieżka"><ol class="crumbs"><li><a href="index.html">Start</a></li><li aria-current="page">Poradnik</li></ol></nav>
+<p class="eyebrow"><span class="rec-dot" aria-hidden="true"></span>Poradnik</p>
+<h1>Jak stworzyć <span class="it">muzykę z AI</span></h1>
+<p class="lead">Narzędzia, opis stylu, tekst po polsku, licencje i prawo: wszystko, co warto wiedzieć, zanim piosenka z AI trafi do filmu, reklamy albo na prezent.</p>
+<ul class="article-meta">
+<li>{{icon name="calendar"}}Stan na 2 grudnia 2026</li>
+<li>{{icon name="clock"}}ok. 20 minut czytania</li>
+<li>{{icon name="shield"}}To nie porada prawna</li>
+</ul>
+<div class="btn-row">
+<a class="btn btn--rec" href="#narzedzia">{{icon name="music"}}Zobacz narzędzia</a>
+<a class="btn btn--ghost" href="#krok-po-kroku">Krok po kroku{{icon name="arrow"}}</a>
+</div>
+</div>
+<div class="page-hero__aside">{{mascot variant="muzyka" lines="Hau! Słucham muzyki z AI i oceniam po swojemu: hau = dobre.|Liczby w tekście pisz słownie: „dwadzieścia pięć”, nie „25”.|Cudzy głos bez pisemnej zgody? Grrr. Tego nie ruszamy."}}</div>
+</div>
+</section>
+
+<section class="section" id="poradnik">
+<div class="container article">
+<nav class="toc" aria-label="Spis treści">
+<p class="toc__title">Spis treści</p>
+<ol>
+<li><a href="#czym-jest">Czym jest muzyka z AI</a></li>
+<li><a href="#narzedzia">Narzędzia</a></li>
+<li><a href="#krok-po-kroku">Krok po kroku</a></li>
+<li><a href="#prompty">Opis stylu, czyli prompt</a></li>
+<li><a href="#po-polsku">Tekst po polsku</a></li>
+<li><a href="#licencje">Licencje</a></li>
+<li><a href="#prawo">Prawo w Polsce i UE</a></li>
+<li><a href="#platformy">YouTube i Spotify</a></li>
+<li><a href="#w-filmie">W filmie i reklamie</a></li>
+<li><a href="#bledy">Najczęstsze błędy</a></li>
+<li><a href="#faq">Pytania i odpowiedzi</a></li>
+<li><a href="#zrodla">Źródła</a></li>
+</ol>
+</nav>
+<div class="prose">
+
+<section id="czym-jest">
+<h2>Czym jest muzyka z AI</h2>
+<p>Generator muzyki tworzy utwór na podstawie opisu. Podajesz gatunek, nastrój, tempo i instrumenty, a przy piosence także tekst. Po chwili dostajesz kilka wersji do wyboru, z wokalem albo instrumentalnych. Najlepiej traktować wynik jak szkic: wybierasz, poprawiasz fragmenty i dopiero potem pobierasz plik.</p>
+<p>Narzędzia dzielą się na dwie grupy:</p>
+<ul>
+<li><b>generatory piosenek</b> tworzą utwór z wokalem i tekstem, np. Suno, ElevenLabs, Mureka czy Google Flow Music;</li>
+<li><b>generatory podkładów</b> tworzą muzykę instrumentalną pod film, rolkę albo prezentację, np. AIVA, Soundraw, Beatoven.ai czy Stable Audio.</li>
+</ul>
+<p>W latach 2025–2026 rynek mocno się zmienił: największe wytwórnie podpisały umowy z twórcami generatorów, a część narzędzi ograniczyła pobieranie utworów. Dlatego przy muzyce z AI regulamin i licencja są tak samo ważne jak brzmienie.</p>
+<div class="callout callout--ink">
+{{icon name="spark"}}
+<div>
+<p><b>W skrócie</b></p>
+<ul>
+<li>Piosenkę z wokalem zrobisz np. w Suno. Do użytku komercyjnego potrzebny jest płatny plan.</li>
+<li>Pod film najprościej użyć podkładu z biblioteki z jasną licencją.</li>
+<li>Udio nie pozwala dziś pobierać utworów.</li>
+<li>Utwór w całości z AI najpewniej nie jest chroniony prawem autorskim, więc nie masz do niego wyłączności.</li>
+<li>Cudzy głos, także „podobny”, tylko za pisemną zgodą.</li>
+</ul>
+</div>
+</div>
+<div class="callout callout--legal">
+{{icon name="shield"}}
+<div>
+<p><b>Poradnik nie jest poradą prawną.</b> Opisuje stan na 2 grudnia 2026 r. Regulaminy narzędzi i przepisy zmieniają się często: przed komercyjnym użyciem utworu sprawdź aktualny regulamin, a przy większym projekcie skonsultuj się z prawnikiem.</p>
+</div>
+</div>
+<h3>Słowniczek</h3>
+<dl class="glossary">
+<div><dt>Prompt</dt><dd>opis stylu: kilka słów lub zdań o tym, jak ma brzmieć utwór.</dd></div>
+<div><dt>BPM</dt><dd>tempo, czyli liczba uderzeń na minutę. 70–90 to spokojnie, 120–130 to tempo do tańca.</dd></div>
+<div><dt>Ścieżki (stems)</dt><dd>osobne pliki z wokalem, perkusją, basem i resztą instrumentów, wygodne przy montażu.</dd></div>
+<div><dt>Inpainting</dt><dd>ponowne wygenerowanie wybranego fragmentu bez zmiany reszty utworu.</dd></div>
+<div><dt>Znak wodny</dt><dd>niewidoczny znacznik w pliku (np. SynthID), po którym da się rozpoznać treść z AI.</dd></div>
+<div><dt>Content ID</dt><dd>system YouTube, który rozpoznaje zgłoszone utwory w filmach i pozwala ich właścicielom zablokować film albo przejąć z niego zarobki.</dd></div>
+<div><dt>Deepfake</dt><dd>treść z AI, która przypomina prawdziwą osobę, miejsce lub zdarzenie i może uchodzić za autentyczną.</dd></div>
+</dl>
+</section>
+
+<section id="narzedzia">
+<h2>Narzędzia do muzyki z AI</h2>
+<p class="stamp">{{icon name="calendar"}}Stan na 2 grudnia 2026 · ceny według cenników dostawców</p>
+<p>Najpierw szybkie porównanie, pod nim szczegóły każdego narzędzia.</p>
+<div class="table-wrap">
+<table class="table" aria-label="Porównanie narzędzi do muzyki z AI">
+<thead><tr><th scope="col">Narzędzie</th><th scope="col">Co tworzy</th><th scope="col">Użycie komercyjne</th></tr></thead>
+<tbody>
+<tr><td><b>Suno</b></td><td>piosenki z wokalem</td><td>płatny plan, od 10 USD miesięcznie</td></tr>
+<tr><td><b>ElevenLabs</b></td><td>piosenki i podkłady</td><td>ElevenMusic Free z dopiskiem o narzędziu; firmy w ElevenCreative od 299 USD miesięcznie</td></tr>
+<tr><td><b>Mureka</b></td><td>piosenki z wokalem</td><td>płatny plan, od 8 USD miesięcznie przy płatności rocznej</td></tr>
+<tr><td><b>Google Flow Music</b></td><td>piosenki z wokalem</td><td>brak wyraźnej licencji komercyjnej</td></tr>
+<tr><td><b>Stable Audio 3.0</b></td><td>głównie podkłady i efekty</td><td>za darmo przy przychodach poniżej 1 mln USD rocznie</td></tr>
+<tr><td><b>AIVA</b></td><td>podkłady</td><td>plan Standard (tylko wybrane platformy) lub Pro</td></tr>
+<tr><td><b>Soundraw</b></td><td>podkłady</td><td>od 24,92 zł miesięcznie przy płatności rocznej</td></tr>
+<tr><td><b>Beatoven.ai</b></td><td>podkłady</td><td>licencja niewyłączna, bez Spotify</td></tr>
+<tr><td><b>Udio</b></td><td>piosenki z wokalem</td><td>pobieranie wyłączone</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>Suno: piosenki z wokalem</h3>
+<p>Suno tworzy całe piosenki: wpisujesz tekst i opis stylu, dostajesz utwór z wokalem. Od 9 września 2026 r. działa na modelu v6 (v6 i v6-wild w płatnych planach, v6-mini dla wszystkich), przygotowanym razem z wytwórniami Warner Music Group, BMG i Believe<sup class="fn"><a href="#zr-1" aria-label="Źródło 1">1</a></sup>. Utwór można przedłużyć, podmienić w nim fragment albo pojedynczą linijkę<sup class="fn"><a href="#zr-2" aria-label="Źródło 2">2</a></sup>, zapisać styl wokalu jako Personę<sup class="fn"><a href="#zr-3" aria-label="Źródło 3">3</a></sup>, wgrać własne nagranie i pobrać osobne ścieżki. Model głosu możesz zrobić tylko z własnego głosu<sup class="fn"><a href="#zr-4" aria-label="Źródło 4">4</a></sup>.</p>
+<p>Plan Free daje 50 kredytów dziennie (10 kredytów to 2 utwory)<sup class="fn"><a href="#zr-5" aria-label="Źródło 5">5</a></sup>, ale tylko 7 pobrań na całe konto i wyłącznie do użytku osobistego. Pro kosztuje 10 USD miesięcznie (8 USD przy płatności rocznej) i daje 20 pobrań w miesiącu, Premier 30 USD (24 USD) i 60 pobrań, a Platinum 120 USD (100 USD) i 120 pobrań<sup class="fn"><a href="#zr-6" aria-label="Źródło 6">6</a></sup>. Limity pobrań obowiązują od 3 września 2026 r., także dla starszych utworów<sup class="fn"><a href="#zr-7" aria-label="Źródło 7">7</a></sup>.</p>
+
+<h3>ElevenLabs: piosenki i podkłady, osobne zasady dla firm</h3>
+<p>Model Music v2.5 (11 września 2026) tworzy utwory z wokalem albo instrumentalne, do 5 minut, i pozwala poprawić wybrany fragment<sup class="fn"><a href="#zr-8" aria-label="Źródło 8">8</a></sup>. Polskiego nie ma na liście obsługiwanych języków<sup class="fn"><a href="#zr-9" aria-label="Źródło 9">9</a></sup>. Uwaga: to dwa produkty na różnych zasadach.</p>
+<ul>
+<li><b>Aplikacja ElevenMusic</b> jest dla twórców. Plan Free to 25 utworów i 5 pobrań dziennie, z użyciem komercyjnym pod warunkiem dopisku „Made with ElevenMusic”. Pro (9,99 USD miesięcznie, 7,99 USD przy płatności rocznej) daje pobrania bez limitu i publikację w serwisach streamingowych<sup class="fn"><a href="#zr-10" aria-label="Źródło 10">10</a></sup>.</li>
+<li><b>Platforma ElevenCreative</b> jest skierowana m.in. do twórców reklam. Plany od Free do Pro są tylko do użytku indywidualnego. Firma, która zatrudnia mniej niż 10 osób, potrzebuje planu Scale (299 USD miesięcznie), a mniej niż 50 osób — planu Business (990 USD). Plan Free nie pozwala pobierać, a film, telewizja i radio wymagają planu Enterprise Music<sup class="fn"><a href="#zr-11" aria-label="Źródło 11">11</a>, <a href="#zr-12" aria-label="Źródło 12">12</a></sup>.</li>
+</ul>
+
+<h3>Mureka</h3>
+<p>Piosenki z wokalem i osobne ścieżki. Płatne plany kosztują 8 USD lub 24 USD miesięcznie przy płatności rocznej i obejmują licencję komercyjną<sup class="fn"><a href="#zr-13" aria-label="Źródło 13">13</a></sup>.</p>
+
+<h3>Google: Gemini i Flow Music</h3>
+<p>W aplikacji Gemini działa model Lyria 3.5. Tworzy utwory do 3 minut, oznaczone niewidocznym znakiem wodnym SynthID, a nazwiska artystów w opisie traktuje tylko jako ogólną inspirację<sup class="fn"><a href="#zr-14" aria-label="Źródło 14">14</a></sup>. Na starcie, 18 lutego 2026 r., Lyria 3 tworzyła 30-sekundowe utwory, dla osób od 18 lat i w 8 językach, wśród których nie było polskiego<sup class="fn"><a href="#zr-15" aria-label="Źródło 15">15</a></sup>.</p>
+<p>Flow Music to dawny ProducerAI (wcześniej Riffusion), który Google kupił 24 lutego 2026 r.<sup class="fn"><a href="#zr-16" aria-label="Źródło 16">16</a></sup> Od 29 lipca 2026 r. działa na modelu Lyria 3.5<sup class="fn"><a href="#zr-17" aria-label="Źródło 17">17</a></sup>. Tworzy piosenki, osobne ścieżki i pliki WAV. Poza planem darmowym są plany za 8, 24 lub 64 USD miesięcznie (6, 18 lub 48 USD przy płatności rocznej). Google nie rości sobie praw do utworów, ale nie daje też wprost licencji komercyjnej, a dostępności serwisu w Polsce nie udało nam się potwierdzić<sup class="fn"><a href="#zr-18" aria-label="Źródło 18">18</a></sup>.</p>
+
+<h3>Stable Audio 3.0: podkłady i efekty</h3>
+<p>Model firmy Stability AI (20 maja 2026) tworzy głównie muzykę instrumentalną i efekty dźwiękowe, do ok. 6 minut, i pozwala poprawiać fragmenty. Według producenta był trenowany na licencjonowanych danych<sup class="fn"><a href="#zr-19" aria-label="Źródło 19">19</a></sup>. Otwarte modele można używać za darmo, także komercyjnie, jeśli roczny przychód firmy lub osoby nie przekracza 1 mln USD<sup class="fn"><a href="#zr-20" aria-label="Źródło 20">20</a></sup>.</p>
+
+<h3>Biblioteki podkładów: AIVA, Soundraw, Beatoven.ai</h3>
+<ul>
+<li><b>AIVA.</b> W planie Free prawa ma AIVA, trzeba podać źródło i nie wolno używać utworów komercyjnie. Standard (11 EUR miesięcznie + VAT przy płatności rocznej) pozwala zarabiać tylko na YouTube, Twitchu, TikToku i Instagramie. W planie Pro (33 EUR) według AIVA prawa autorskie należą do Ciebie<sup class="fn"><a href="#zr-21" aria-label="Źródło 21">21</a></sup>.</li>
+<li><b>Soundraw.</b> Plan Creator kosztuje 24,92 zł miesięcznie przy płatności rocznej (42,90 zł przy miesięcznej), Artist Pro z osobnymi ścieżkami 54,92 zł (127,90 zł)<sup class="fn"><a href="#zr-22" aria-label="Źródło 22">22</a></sup>. Licencja obejmuje osoby i firmy zatrudniające mniej niż 10 osób. Praca dla klientów oraz radio i telewizja we własnych projektach są dozwolone. Przy filmach, programach i reklamach, których nie jesteś właścicielem, trzeba najpierw zapytać Soundraw. Utworów nie wolno rejestrować w Content ID<sup class="fn"><a href="#zr-23" aria-label="Źródło 23">23</a></sup>.</li>
+<li><b>Beatoven.ai</b> ma certyfikat Fairly Trained, przyznawany modelom trenowanym na licencjonowanych danych. Daje bezterminową, niewyłączną licencję, ale utwór pozostaje własnością Beatoven i nie można go publikować na Spotify<sup class="fn"><a href="#zr-24" aria-label="Źródło 24">24</a></sup>.</li>
+</ul>
+
+<div class="callout">
+{{icon name="close"}}
+<div>
+<p><b>Udio nie pozwala pobierać utworów.</b> Po ugodzie z Universal Music Group z 29 października 2025 r. Udio zmienia się w zamknięty, licencjonowany serwis<sup class="fn"><a href="#zr-25" aria-label="Źródło 25">25</a></sup>. Pobieranie audio, wideo i ścieżek jest wyłączone, z wyjątkiem jednego 48-godzinnego okna na początku listopada 2025 r.<sup class="fn"><a href="#zr-26" aria-label="Źródło 26">26</a>, <a href="#zr-27" aria-label="Źródło 27">27</a></sup> Zapowiadana aplikacja (według prasy branżowej: „Starstruck”) ma nie pozwalać na eksport utworów<sup class="fn"><a href="#zr-28" aria-label="Źródło 28">28</a></sup>. Do pracy dla klienta Udio się dziś nie nadaje.</p>
+</div>
+</div>
+
+<h3>Dlaczego narzędzia ograniczyły pobieranie</h3>
+<p>Wytwórnie pozywały twórców generatorów, a od jesieni 2025 r. zaczęły podpisywać z nimi umowy:</p>
+<ul>
+<li><b>Universal Music Group i Udio</b> (29 października 2025): Udio staje się zamkniętym serwisem<sup class="fn"><a href="#zr-25" aria-label="Źródło 25">25</a></sup>. W kolejnych miesiącach umowy z Udio podpisali m.in. Warner, Merlin, Kobalt i Believe; Sony — nie<sup class="fn"><a href="#zr-28" aria-label="Źródło 28">28</a></sup>.</li>
+<li><b>Warner Music Group i Suno</b> (25 listopada 2025): licencjonowane modele w 2026 r. i pobieranie tylko w płatnych planach<sup class="fn"><a href="#zr-29" aria-label="Źródło 29">29</a></sup>. Efektem są limity pobrań od 3 września i model v6 od 9 września 2026 r.<sup class="fn"><a href="#zr-1" aria-label="Źródło 1">1</a>, <a href="#zr-7" aria-label="Źródło 7">7</a></sup></li>
+<li><b>Universal i Sony nadal pozywają Suno.</b> W drugim pozwie (18 września 2026) twierdzą, że model v6 wyrasta z tych samych naruszeń co poprzednie<sup class="fn"><a href="#zr-30" aria-label="Źródło 30">30</a></sup>.</li>
+<li><b>GEMA wygrała z Suno</b> przed sądem w Monachium (Landgericht München I, 31 lipca 2026, wyrok nieprawomocny)<sup class="fn"><a href="#zr-31" aria-label="Źródło 31">31</a></sup>.</li>
+<li><b>Universal i ElevenLabs</b> (10 września 2026): osobna platforma dla fanów<sup class="fn"><a href="#zr-32" aria-label="Źródło 32">32</a></sup>.</li>
+</ul>
+<p>Wniosek dla Ciebie: regulaminy zmieniają się częściej niż kiedyś, więc przed komercyjnym użyciem utworu zawsze sprawdź aktualną wersję.</p>
+</section>
+
+<section id="krok-po-kroku">
+<h2>Krok po kroku: od pomysłu do pliku</h2>
+<p>Na przykładzie Suno. W innych narzędziach kolejność jest podobna.</p>
+<ol class="steps">
+<li><h3>Pomysł i cel</h3><p>Ustal, do czego jest utwór (rolka, reklama, film, prezent), ile ma trwać, jaki ma mieć nastrój i gdzie zostanie opublikowany. Od miejsca publikacji zależy, jakiego planu i licencji potrzebujesz.</p></li>
+<li><h3>Opis stylu</h3><p>Opisz po angielsku gatunek, tempo, instrumenty, wokal i nastrój. Szczegóły znajdziesz w części <a href="#prompty">o opisie stylu</a>.</p></li>
+<li><h3>Tekst ze znacznikami</h3><p>Podziel tekst znacznikami części utworu: [Verse] to zwrotka, [Chorus] refren, [Bridge] mostek. Chórki zapisz w nawiasach okrągłych.</p></li>
+<li><h3>Warianty</h3><p>Wygeneruj kilka wersji i wybierz najlepszą. Zapisuj opisy, które działają, przydadzą się przy kolejnych utworach.</p></li>
+<li><h3>Poprawki</h3><p>Przedłuż utwór, podmień słabszy fragment albo pojedynczą linijkę<sup class="fn"><a href="#zr-2" aria-label="Źródło 2">2</a></sup>. Źle zaśpiewaną linijkę wygeneruj ponownie albo zmień jej zapis.</p></li>
+<li><h3>Pobranie i dokumentacja</h3><p>Pobierz utwór w planie, który pozwala na Twoje zastosowanie. Zapisz narzędzie, plan, datę, opis i tekst oraz potwierdzenie płatności. Przydadzą się, gdy ktoś zapyta o licencję.</p></li>
+</ol>
+</section>
+
+<section id="prompty">
+<h2>Opis stylu, czyli prompt</h2>
+<p>Opis stylu to kilka słów lub zdań o tym, jak utwór ma brzmieć. Generatory najlepiej rozumieją go po angielsku. Im konkretniej, tym mniej losowania. Warto podać<sup class="fn"><a href="#zr-33" aria-label="Źródło 33">33</a>, <a href="#zr-34" aria-label="Źródło 34">34</a></sup>:</p>
+<ul>
+<li><b>gatunek i epokę</b>, np. <i>80s synth-pop</i>, <i>acoustic folk</i>;</li>
+<li><b>nastrój</b>: <i>uplifting</i>, <i>nostalgic</i>, <i>calm</i>;</li>
+<li><b>tempo i tonację</b>: <i>110 BPM</i>, <i>in A minor</i>;</li>
+<li><b>instrumenty</b>: <i>piano, acoustic guitar, soft strings</i>;</li>
+<li><b>wokal</b>: <i>warm female vocal</i>, <i>male choir</i> albo <i>instrumental only</i>;</li>
+<li><b>brzmienie i aranżację</b>: <i>clean modern mix</i>, <i>builds up to a big chorus</i>;</li>
+<li><b>czas</b>, np. <i>60 seconds, ending with a clear final chord</i>.</li>
+</ul>
+
+<h3>Przykłady do skopiowania</h3>
+<div class="prompt">
+<span class="prompt__label">Podkład pod film firmowy</span>
+<pre>Uplifting corporate pop, 110 BPM, warm piano, light acoustic guitar, soft claps, airy synth pads, instrumental only, clean modern mix, gentle build, 60 seconds, ending with a clear final chord</pre>
+<button class="prompt__copy" type="button" data-copy>Kopiuj</button>
+</div>
+<div class="prompt">
+<span class="prompt__label">Rolka do mediów społecznościowych</span>
+<pre>Energetic electro-pop, 124 BPM, punchy drums, bright synth bass, short vocal chops without lyrics, loud modern mix, strong drop after 5 seconds, 30 seconds</pre>
+<button class="prompt__copy" type="button" data-copy>Kopiuj</button>
+</div>
+<div class="prompt">
+<span class="prompt__label">Piosenka po polsku: opis stylu</span>
+<pre>Acoustic pop ballad, 90 BPM, warm female vocal, piano and soft strings, Polish lyrics, natural Polish pronunciation, intimate and nostalgic</pre>
+<button class="prompt__copy" type="button" data-copy>Kopiuj</button>
+</div>
+<div class="prompt">
+<span class="prompt__label">Piosenka po polsku: tekst ze znacznikami</span>
+<pre>[Verse]
+Pamiętam wasz pierwszy dom,
+w kuchni radio, cichy ton.
+Minęło trzydzieści lat,
+a z wami wciąż ten sam świat.
+
+[Chorus]
+Dziękujemy za ten czas,
+za to, że jesteście w nas.
+(dziękujemy, dziękujemy)
+
+[Outro]
+Trzydzieści lat i dalej razem.</pre>
+<button class="prompt__copy" type="button" data-copy>Kopiuj</button>
+</div>
+
+<h3>Znaczniki w tekście</h3>
+<p>Znaczniki w nawiasach kwadratowych podpowiadają generatorowi budowę utworu: [Intro], [Verse] (zwrotka), [Pre-Chorus] (przejście do refrenu), [Chorus] (refren), [Bridge] (mostek), [Instrumental] (część bez śpiewu), [Outro] (zakończenie). Tekst w nawiasach okrągłych zwykle trafia do chórków. To zwyczaj użytkowników, a nie oficjalna instrukcja, więc działa często, ale nie zawsze<sup class="fn"><a href="#zr-35" aria-label="Źródło 35">35</a></sup>.</p>
+
+<h3>Czego unikać</h3>
+<ul>
+<li><b>Nazwisk artystów.</b> Suno je blokuje albo zamienia na opis stylu<sup class="fn"><a href="#zr-35" aria-label="Źródło 35">35</a></sup>. Zamiast „jak [wykonawca]” opisz epokę, instrumenty i wokal.</li>
+<li><b>Cudzych nagrań i tekstów.</b> Suno i ElevenLabs sprawdzają wgrywane pliki, a użycie cudzego utworu to ryzyko naruszenia praw<sup class="fn"><a href="#zr-1" aria-label="Źródło 1">1</a>, <a href="#zr-4" aria-label="Źródło 4">4</a>, <a href="#zr-9" aria-label="Źródło 9">9</a></sup>.</li>
+<li><b>Cudzych głosów.</b> W Suno model głosu zrobisz tylko z własnego głosu<sup class="fn"><a href="#zr-4" aria-label="Źródło 4">4</a></sup>.</li>
+</ul>
+</section>
+
+<section id="po-polsku">
+<h2>Tekst po polsku</h2>
+<p>Polski to dla generatorów trudny język. ElevenLabs i Google nie wymieniają go wśród obsługiwanych języków<sup class="fn"><a href="#zr-9" aria-label="Źródło 9">9</a>, <a href="#zr-15" aria-label="Źródło 15">15</a></sup>. Suno śpiewa po polsku, ale z typowymi błędami: akcent pada na złą sylabę, końcówki są „połykane”, a sz, cz i rz potrafią się pomieszać<sup class="fn"><a href="#zr-35" aria-label="Źródło 35">35</a>, <a href="#zr-36" aria-label="Źródło 36">36</a></sup>. Co pomaga:</p>
+<ul class="list-check">
+<li>Opis stylu po angielsku z dopiskiem <i>Polish lyrics, natural Polish pronunciation</i>.</li>
+<li>Tekst z polskimi znakami.</li>
+<li>Liczby zapisane słownie.</li>
+<li>Nazwy firm i obce słowa zapisane tak, jak się je wymawia.</li>
+<li>Krótkie wersy, po 6–9 sylab.</li>
+<li>Akcentowane sylaby (po polsku zwykle przedostatnie) na mocnych miejscach melodii.</li>
+<li>Refren za każdym razem identyczny.</li>
+<li>Tekst na 2–3 minuty śpiewania.</li>
+<li>Źle zaśpiewana linijka wygenerowana ponownie zamiast całego utworu.</li>
+</ul>
+<div class="table-wrap">
+<table class="table table--compact" aria-label="Przykłady zapisu tekstu po polsku">
+<thead><tr><th scope="col">Zamiast</th><th scope="col">Napisz</th></tr></thead>
+<tbody>
+<tr><td>30 lat razem</td><td>trzydzieści lat razem</td></tr>
+<tr><td>1 maja</td><td>pierwszego maja</td></tr>
+<tr><td>Ola &amp; Kuba</td><td>Ola i Kuba</td></tr>
+<tr><td>na Facebooku</td><td>na Fejsbuku</td></tr>
+<tr><td>zolw, zrodlo</td><td>żółw, źródło</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="licencje">
+<h2>Licencje: co wolno z utworem</h2>
+<p class="stamp">{{icon name="calendar"}}Stan na 2 grudnia 2026 · przed użyciem sprawdź aktualny regulamin</p>
+<p>Najważniejsza zasada: <b>do użytku komercyjnego potrzebujesz płatnego planu</b>, i to w chwili tworzenia lub pobrania utworu. Komercyjnie to nie tylko reklama, ale też film dla klienta, rolka firmy, piosenka sprzedana jako prezent czy kanał, na którym zarabiasz.</p>
+<h3>Suno</h3>
+<ul>
+<li>Komercyjnie możesz używać tylko utworów pobranych w płatnym planie, w ramach miesięcznego limitu pobrań<sup class="fn"><a href="#zr-4" aria-label="Źródło 4">4</a>, <a href="#zr-7" aria-label="Źródło 7">7</a></sup>.</li>
+<li>Wykupienie płatnego planu nie daje praw do utworów stworzonych wcześniej w planie Free. Suno może zrobić wyjątek, ale nie musi<sup class="fn"><a href="#zr-37" aria-label="Źródło 37">37</a></sup>.</li>
+<li>Remiksów nie wolno używać komercyjnie<sup class="fn"><a href="#zr-4" aria-label="Źródło 4">4</a></sup>.</li>
+<li>Utwory pobrane w czasie subskrypcji można wykorzystać w filmie i telewizji<sup class="fn"><a href="#zr-38" aria-label="Źródło 38">38</a></sup>.</li>
+<li>Suno nie gwarantuje, że do utworu powstaną prawa autorskie. Podobny utwór może dostać ktoś inny, a Suno może trenować modele na Twoich materiałach<sup class="fn"><a href="#zr-4" aria-label="Źródło 4">4</a></sup>.</li>
+</ul>
+<h3>ElevenLabs</h3>
+<ul>
+<li>W aplikacji ElevenMusic plan Free pozwala na użycie komercyjne z dopiskiem „Made with ElevenMusic”<sup class="fn"><a href="#zr-10" aria-label="Źródło 10">10</a></sup>.</li>
+<li>W ElevenCreative plany od Free do Pro są tylko do użytku indywidualnego. Firma potrzebuje planu Scale (poniżej 10 osób) albo Business (poniżej 50 osób). Film, telewizja i radio wymagają planu Enterprise Music, którego nie zastąpi wersja Enterprise Music Lite<sup class="fn"><a href="#zr-11" aria-label="Źródło 11">11</a></sup>.</li>
+</ul>
+<h3>Biblioteki podkładów</h3>
+<p>AIVA, Soundraw i Beatoven.ai mają prostsze licencje, ale też z wyjątkami. AIVA Standard działa tylko na wybranych platformach. Soundraw wymaga pytania przy cudzych filmach, programach i reklamach i zabrania Content ID. Beatoven.ai nie pozwala na Spotify<sup class="fn"><a href="#zr-21" aria-label="Źródło 21">21</a>, <a href="#zr-23" aria-label="Źródło 23">23</a>, <a href="#zr-24" aria-label="Źródło 24">24</a></sup>.</p>
+<div class="callout callout--legal">
+{{icon name="check"}}
+<div>
+<p><b>Zanim użyjesz utworu komercyjnie, sprawdź:</b></p>
+<ul>
+<li>czy plan pozwala na takie użycie (reklama, film, telewizja, radio, streaming);</li>
+<li>czy utwór powstał albo został pobrany w płatnym planie;</li>
+<li>czy regulamin wymaga dopisku o narzędziu;</li>
+<li>czy w utworze nie ma cudzego głosu, tekstu ani nagrania;</li>
+<li>czy masz zapisane narzędzie, plan, datę, opis, tekst i potwierdzenie płatności.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="prawo">
+<h2>Prawo w Polsce i UE</h2>
+<p class="stamp">{{icon name="calendar"}}Stan na 2 grudnia 2026 · to nie jest porada prawna</p>
+<h3>Czy utwór z AI jest chroniony prawem autorskim?</h3>
+<p>Polska ustawa chroni utwór, czyli „przejaw działalności twórczej o indywidualnym charakterze” (art. 1 ust. 1 ustawy o prawie autorskim i prawach pokrewnych)<sup class="fn"><a href="#zr-39" aria-label="Źródło 39">39</a></sup>. Ochrona wymaga twórcy, który jest człowiekiem. Utwór wygenerowany w całości przez AI najpewniej nie jest więc chroniony, a Twój własny tekst piosenki czy Twoja aranżacja mogą być. To interpretacja: wiążącego stanowiska polskiego urzędu ani wyroku polskiego sądu w tej sprawie nie znaleźliśmy. Podobnie widzą to inni:</p>
+<ul>
+<li><b>ZAiKS</b> rejestruje tylko utwory stworzone przez człowieka. Utwór powstały z pomocą AI może zostać zarejestrowany, jeśli człowiek zachował twórczą kontrolę<sup class="fn"><a href="#zr-40" aria-label="Źródło 40">40</a></sup>. W maju 2026 r. dyrektor generalny ZAiKS-u powiedział o częściach stworzonych przez AI wprost: „To nie są utwory”; nie ma za nie wypłat<sup class="fn"><a href="#zr-41" aria-label="Źródło 41">41</a></sup>.</li>
+<li><b>Sąd rejonowy w Monachium</b> (13 lutego 2026) odmówił ochrony logotypom wygenerowanym przez AI. Nawet długie, szczegółowe prompty nie wystarczyły<sup class="fn"><a href="#zr-42" aria-label="Źródło 42">42</a></sup>.</li>
+<li><b>Parlament Europejski</b> w niewiążącej rezolucji z 10 marca 2026 r. uznał, że treści w pełni wygenerowane przez AI powinny pozostać bez ochrony<sup class="fn"><a href="#zr-43" aria-label="Źródło 43">43</a></sup>.</li>
+</ul>
+<p><b>Co z tego wynika w praktyce:</b> nie masz wyłączności. Ten sam albo bardzo podobny utwór może wykorzystać konkurencja, a prawo autorskie jej nie zatrzyma. Jeśli wyłączność jest ważna, np. przy jinglu marki, postaw na utwór z dużym udziałem człowieka: własny tekst, kompozycję i aranżację.</p>
+
+<h3>AI Act: oznaczanie treści z AI od 2 sierpnia 2026</h3>
+<p>Unijne rozporządzenie o sztucznej inteligencji (AI Act) w art. 50 nakłada obowiązki przejrzystości. Stosuje się je od 2 sierpnia 2026 r.<sup class="fn"><a href="#zr-44" aria-label="Źródło 44">44</a></sup></p>
+<ul>
+<li><b>Dostawcy narzędzi</b> muszą oznaczać wygenerowane treści w sposób czytelny dla maszyn, np. znakiem wodnym albo w metadanych. Systemy wprowadzone na rynek przed 2 sierpnia 2026 r. miały na to czas do 2 grudnia 2026 r., tak przewiduje rozporządzenie 2026/1744, tzw. omnibus cyfrowy<sup class="fn"><a href="#zr-45" aria-label="Źródło 45">45</a></sup>.</li>
+<li><b>Firmy i osoby, które używają AI zawodowo</b>, muszą ujawnić, że treść jest deepfakiem, czyli przypomina prawdziwe osoby, miejsca lub zdarzenia i mogłaby uchodzić za autentyczną. Małe firmy nie są z tego zwolnione. Przy dziełach ewidentnie artystycznych, satyrycznych lub fikcyjnych wystarczy informacja podana tak, by nie psuła odbioru<sup class="fn"><a href="#zr-44" aria-label="Źródło 44">44</a></sup>. Kodeks postępowania (10 czerwca 2026) i wytyczne Komisji Europejskiej (20 lipca 2026) czytają ten wyjątek wąsko, a komentatorzy wskazują, że w reklamie obowiązuje zwykłe oznaczenie<sup class="fn"><a href="#zr-46" aria-label="Źródło 46">46</a>, <a href="#zr-47" aria-label="Źródło 47">47</a></sup>.</li>
+<li><b>Kary</b> za naruszenie obowiązków z art. 50 sięgają 15 mln EUR albo 3% światowego rocznego obrotu, w zależności od tego, która kwota jest wyższa. Dla małych i średnich firm liczy się niższa z nich<sup class="fn"><a href="#zr-44" aria-label="Źródło 44">44</a></sup>.</li>
+</ul>
+<p><b>Nasza interpretacja:</b> oryginalna muzyka z AI, która nikogo nie naśladuje, zwykle nie jest deepfakiem. Sklonowany albo łudząco podobny głos prawdziwej osoby już tak.</p>
+<p>W Polsce nadzór nad rynkiem AI sprawuje Komisja Rozwoju i Bezpieczeństwa Sztucznej Inteligencji, utworzona ustawą o systemach sztucznej inteligencji (Dz.U. 2026 poz. 1003). Ustawa obowiązuje od 11 sierpnia 2026 r., a część przepisów, m.in. o kontroli, postępowaniu i karach, od 28 października 2026 r.<sup class="fn"><a href="#zr-48" aria-label="Źródło 48">48</a></sup></p>
+
+<h3>Wyrok w sprawie podrobionego głosu lektora</h3>
+<p>13 listopada 2026 r. Sąd Okręgowy w Warszawie (sygn. XXII GW 724/2025) uznał, że reklamy z głosem AI łudząco podobnym do głosu lektora naruszyły jego dobra osobiste. Firma twierdziła, że użyła syntetycznego głosu z biblioteki, ale sąd ocenił wrażenie przeciętnego słuchacza, a nie użytą technologię. Nakazał usunięcie reklam i zakazał dalszego używania głosu, a do tego zasądził przeprosiny (m.in. na Facebooku i na stronie firmy), 30 000 zł zadośćuczynienia i dodatkowo 17 280 zł. Wyrok jest nieprawomocny<sup class="fn"><a href="#zr-49" aria-label="Źródło 49">49</a>, <a href="#zr-50" aria-label="Źródło 50">50</a></sup>.</p>
+<p>Wniosek: chroniony jest każdy głos, nie tylko głos znanej osoby. Głos „w stylu” konkretnej osoby tylko za jej pisemną zgodą.</p>
+</section>
+
+<section id="platformy">
+<h2>YouTube i Spotify</h2>
+<p class="stamp">{{icon name="calendar"}}Stan na 2 grudnia 2026</p>
+<h3>YouTube</h3>
+<ul>
+<li><b>Oznaczenie.</b> Realistyczne treści zmienione albo wygenerowane przez AI trzeba oznaczyć przy publikacji w YouTube Studio. Muzyka z AI, która jest głównym elementem filmu, to jeden z przykładów w zasadach YouTube. Samo oznaczenie nie ogranicza zasięgu, a jego brak grozi usunięciem filmu albo zawieszeniem w Programie partnerskim YouTube<sup class="fn"><a href="#zr-51" aria-label="Źródło 51">51</a></sup>.</li>
+<li><b>Zarabianie.</b> Od 15 lipca 2025 r. na treściach „nieautentycznych”, czyli produkowanych masowo według szablonu, także z pomocą AI, nie można zarabiać<sup class="fn"><a href="#zr-52" aria-label="Źródło 52">52</a></sup>.</li>
+<li><b>Content ID.</b> Utwory z AI mogą nie być unikalne<sup class="fn"><a href="#zr-4" aria-label="Źródło 4">4</a></sup>, więc podobny utwór może zgłosić do Content ID ktoś inny. Soundraw zabrania rejestrowania swoich utworów w Content ID<sup class="fn"><a href="#zr-23" aria-label="Źródło 23">23</a></sup>.</li>
+<li><b>Narzędzia YouTube.</b> Dream Track nie działa w Europejskim Obszarze Gospodarczym<sup class="fn"><a href="#zr-53" aria-label="Źródło 53">53</a></sup>, a zapowiedziana 5 maja 2026 r. podmiana utworów z Content ID na zamienniki z AI ma działać tylko w USA<sup class="fn"><a href="#zr-54" aria-label="Źródło 54">54</a></sup>.</li>
+</ul>
+<h3>Spotify</h3>
+<ul>
+<li>Od 25 września 2025 r. Spotify pozwala naśladować cudzy głos tylko za zgodą tej osoby, filtruje spam i wprowadza informację o udziale AI w opisie utworu (standard DDEX)<sup class="fn"><a href="#zr-55" aria-label="Źródło 55">55</a></sup>. Od kwietnia 2026 r. takie oznaczenia pojawiają się w opisach utworów, jeśli artysta zgłosi je przez wytwórnię lub dystrybutora; to rozwiązanie dobrowolne<sup class="fn"><a href="#zr-56" aria-label="Źródło 56">56</a></sup>.</li>
+<li>Profile oznaczone jako „AI Persona” (zapowiedź 11 sierpnia 2026, wdrażane od połowy września) nie trafiają do rekomendacji, chyba że słuchacz sam je obserwuje<sup class="fn"><a href="#zr-57" aria-label="Źródło 57">57</a></sup>.</li>
+<li>Nie każdy utwór z AI możesz opublikować w serwisach streamingowych: Beatoven.ai nie pozwala na Spotify, a ElevenMusic pozwala na publikację dopiero w planie Pro<sup class="fn"><a href="#zr-10" aria-label="Źródło 10">10</a>, <a href="#zr-24" aria-label="Źródło 24">24</a></sup>.</li>
+</ul>
+</section>
+
+<section id="w-filmie">
+<h2>Muzyka z AI w filmie i reklamie</h2>
+<p>Kilka praktycznych zasad dla filmów, rolek i reklam.</p>
+<h3>Podkład pod film firmowy lub ślubny</h3>
+<p>Najprościej sięgnąć po bibliotekę z jasną licencją: AIVA Pro, Soundraw, Beatoven.ai albo Stable Audio. Sprawdź wyjątki: Soundraw przy cudzych filmach i reklamach, ElevenLabs przy filmie, telewizji i radiu<sup class="fn"><a href="#zr-11" aria-label="Źródło 11">11</a>, <a href="#zr-23" aria-label="Źródło 23">23</a></sup>.</p>
+<h3>Jingiel i reklama</h3>
+<p>Utwory z Suno pobrane w płatnym planie można wykorzystać w filmie i telewizji<sup class="fn"><a href="#zr-38" aria-label="Źródło 38">38</a></sup>. W ElevenCreative firma potrzebuje co najmniej planu Scale, a emisja w telewizji i radiu planu Enterprise Music<sup class="fn"><a href="#zr-11" aria-label="Źródło 11">11</a></sup>. Pamiętaj, że bez praw autorskich nie zarezerwujesz melodii dla swojej marki.</p>
+<h3>Piosenka na prezent</h3>
+<p>Spersonalizowana piosenka, np. na rocznicę rodziców, sprzedana komuś to użycie komercyjne: potrzebny jest płatny plan i pobranie w ramach limitu<sup class="fn"><a href="#zr-4" aria-label="Źródło 4">4</a>, <a href="#zr-7" aria-label="Źródło 7">7</a></sup>. Imiona i rodzinne historie to dane osobowe, a Suno może trenować modele na przesłanych treściach, więc nie wpisuj więcej, niż trzeba. Głos podobny do głosu bliskiej osoby tylko za jej pisemną zgodą<sup class="fn"><a href="#zr-49" aria-label="Źródło 49">49</a></sup>.</p>
+<h3>Rolki w mediach społecznościowych</h3>
+<p>Oznacz treści z AI tam, gdzie wymaga tego platforma, zostaw wymagane dopiski (np. „Made with ElevenMusic”) i nie usuwaj znaków wodnych<sup class="fn"><a href="#zr-10" aria-label="Źródło 10">10</a>, <a href="#zr-21" aria-label="Źródło 21">21</a>, <a href="#zr-51" aria-label="Źródło 51">51</a></sup>.</p>
+<h3>Umowa z klientem</h3>
+<p>Zapisz narzędzie, plan, datę i warunki licencji, zachowaj opisy i potwierdzenia płatności. Nie obiecuj klientowi praw autorskich do utworu z AI, bo narzędzia też ich nie gwarantują<sup class="fn"><a href="#zr-4" aria-label="Źródło 4">4</a></sup>.</p>
+</section>
+
+<section id="bledy">
+<h2>Najczęstsze błędy</h2>
+<ol>
+<li><b>Utwór z darmowego planu w reklamie.</b> W Suno Free utwory są tylko do użytku osobistego, a późniejsza subskrypcja tego nie zmienia<sup class="fn"><a href="#zr-7" aria-label="Źródło 7">7</a>, <a href="#zr-37" aria-label="Źródło 37">37</a></sup>.</li>
+<li><b>Liczenie na wyłączność.</b> Utwór w całości z AI najpewniej nie jest chroniony, a podobny może dostać ktoś inny.</li>
+<li><b>Nazwiska artystów w opisie.</b> Zamiast „jak…” opisz epokę, instrumenty i wokal.</li>
+<li><b>Cudzy głos bez zgody.</b> Liczy się wrażenie przeciętnego słuchacza, a nie technologia, tak uznał Sąd Okręgowy w Warszawie (wyrok nieprawomocny).</li>
+<li><b>Wgrywanie cudzych nagrań i tekstów.</b> Generatory je sprawdzają, a ryzyko naruszenia praw zostaje po Twojej stronie.</li>
+<li><b>Brak oznaczenia na YouTube.</b> Grozi usunięciem filmu albo zawieszeniem w programie partnerskim.</li>
+<li><b>Usuwanie znaków wodnych i wymaganych dopisków.</b></li>
+<li><b>Liczby cyframi i tekst bez polskich znaków.</b> Generator przeczyta je po swojemu.</li>
+<li><b>Udio w projekcie dla klienta.</b> Utworu nie pobierzesz.</li>
+<li><b>Masowe wrzucanie podobnych utworów.</b> YouTube nie pozwala zarabiać na treściach produkowanych taśmowo.</li>
+<li><b>Brak dokumentacji.</b> Bez zapisanego planu, daty i opisu trudno pokazać, że utwór był pobrany zgodnie z licencją.</li>
+</ol>
+</section>
+
+<section id="faq">
+<h2>Pytania i odpowiedzi</h2>
+<div class="faq">
+<details><summary>Czy mogę użyć piosenki z AI w reklamie?</summary><div><p>Tak, jeśli pozwala na to regulamin narzędzia. Zwykle potrzebny jest płatny plan, a przy telewizji i radiu czasem najwyższy (w ElevenLabs: Enterprise Music). Jeśli w reklamie pojawia się głos podobny do głosu prawdziwej osoby, potrzebujesz jej zgody.</p></div></details>
+<details><summary>Czy utwór z AI jest mój?</summary><div><p>Regulamin może pozwalać Ci używać go komercyjnie, ale prawa autorskie do utworu w całości z AI najpewniej nie powstają. Chroniony może być Twój własny tekst, kompozycja czy aranżacja. Szczegóły w części <a href="#prawo">o prawie</a>.</p></div></details>
+<details><summary>Czy AI zaśpiewa po polsku?</summary><div><p>Tak, ale z błędami w akcentach i końcówkach. Pomaga opis stylu po angielsku z dopiskiem o polskiej wymowie, liczby zapisane słownie i krótkie wersy. Zobacz <a href="#po-polsku">wskazówki</a>.</p></div></details>
+<details><summary>Czy muszę oznaczać muzykę z AI?</summary><div><p>Na YouTube tak, jeśli treść jest realistyczna, a muzyka z AI jest głównym elementem filmu. AI Act wymaga od firm ujawniania deepfake’ów: oryginalna muzyka, która nikogo nie naśladuje, zwykle nim nie jest, sklonowany głos tak. Na Spotify informacja o AI w opisie utworu jest dobrowolna.</p></div></details>
+<details><summary>Czy mogę sklonować głos znanego piosenkarza albo lektora?</summary><div><p>Nie bez jego pisemnej zgody. Sąd Okręgowy w Warszawie uznał 13 listopada 2026 r. (wyrok nieprawomocny), że nawet łudząco podobny głos narusza dobra osobiste. Suno pozwala zrobić model głosu tylko z własnego głosu.</p></div></details>
+<details><summary>Ile to kosztuje?</summary><div><p>Od zera, z ograniczeniami, do kilkudziesięciu dolarów miesięcznie, np. Suno Pro 10 USD, ElevenMusic Pro 9,99 USD, Soundraw Creator 24,92 zł przy płatności rocznej. Firmy w ElevenCreative płacą od 299 USD miesięcznie. Ceny według stanu na 2 grudnia 2026 r.</p></div></details>
+<details><summary>Czy zrobicie nam muzykę z AI?</summary><div><p>Muzyki z AI nie sprzedajemy jako osobnej usługi, ten poradnik to wiedza, którą się dzielimy. Robimy za to filmy, rolki i reklamy. <a href="kontakt.html#formularz">Napisz</a>, co chcesz pokazać, a zaproponujemy formę i muzykę pasującą do miejsca publikacji.</p></div></details>
+</div>
+</section>
+
+<section id="zrodla" class="footnotes">
+<h2>Źródła</h2>
+<p>Stan na 2 grudnia 2026 r. Najważniejsze twierdzenia prawne i licencyjne sprawdziliśmy ponownie w źródłach 3 grudnia 2026 r. Strony bez daty publikacji czytaliśmy 2–3 grudnia 2026 r.</p>
+<ol>
+<li id="zr-1"><a href="https://suno.com/blog/introducing-v6" target="_blank" rel="noopener">Suno: „Introducing v6”</a>, 9 września 2026</li>
+<li id="zr-2"><a href="https://help.suno.com/en/categories/2828097-edit" target="_blank" rel="noopener">Suno Help: edycja utworów</a></li>
+<li id="zr-3"><a href="https://help.suno.com/en/articles/3484161" target="_blank" rel="noopener">Suno Help: Persony</a></li>
+<li id="zr-4"><a href="https://suno.com/terms" target="_blank" rel="noopener">Suno: Terms of Service</a>, obowiązują od 3 września 2026</li>
+<li id="zr-5"><a href="https://help.suno.com/en/articles/13924481" target="_blank" rel="noopener">Suno Help: kredyty</a></li>
+<li id="zr-6"><a href="https://suno.com/pricing" target="_blank" rel="noopener">Suno: cennik</a></li>
+<li id="zr-7"><a href="https://help.suno.com/en/articles/13614785" target="_blank" rel="noopener">Suno Help: limity pobrań</a>, od 3 września 2026</li>
+<li id="zr-8"><a href="https://elevenlabs.io/blog/music-v2-5-model" target="_blank" rel="noopener">ElevenLabs: Music v2.5</a>, 11 września 2026</li>
+<li id="zr-9"><a href="https://elevenlabs.io/docs/overview/capabilities/music" target="_blank" rel="noopener">ElevenLabs Docs: Music — możliwości i języki</a></li>
+<li id="zr-10"><a href="https://elevenmusic.io/pricing" target="_blank" rel="noopener">ElevenMusic: cennik</a></li>
+<li id="zr-11"><a href="https://elevenlabs.io/eleven-music-model-specific-terms" target="_blank" rel="noopener">ElevenLabs: Eleven Music Model Specific Terms</a>, aktualizacja 9 października 2026</li>
+<li id="zr-12"><a href="https://elevenlabs.io/pricing" target="_blank" rel="noopener">ElevenLabs: cennik</a></li>
+<li id="zr-13"><a href="https://www.mureka.ai/" target="_blank" rel="noopener">Mureka: plany i licencja</a></li>
+<li id="zr-14"><a href="https://gemini.google/overview/music-generation/" target="_blank" rel="noopener">Google Gemini: tworzenie muzyki</a></li>
+<li id="zr-15"><a href="https://blog.google/innovation-and-ai/products/gemini-app/lyria-3/" target="_blank" rel="noopener">Google: Lyria 3 w aplikacji Gemini</a>, 18 lutego 2026</li>
+<li id="zr-16"><a href="https://www.musicbusinessworldwide.com/google-acquires-ai-music-platform-and-suno-challenger-producerai/" target="_blank" rel="noopener">Music Business Worldwide: Google kupuje ProducerAI</a>, 24 lutego 2026</li>
+<li id="zr-17"><a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/lyria-3-5/" target="_blank" rel="noopener">Google: Lyria 3.5</a>, 29 lipca 2026</li>
+<li id="zr-18"><a href="https://www.flowmusic.app/pricing" target="_blank" rel="noopener">Flow Music: cennik</a></li>
+<li id="zr-19"><a href="https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models" target="_blank" rel="noopener">Stability AI: „Meet Stable Audio 3”</a>, 20 maja 2026</li>
+<li id="zr-20"><a href="https://stability.ai/license" target="_blank" rel="noopener">Stability AI: licencja (Community License)</a></li>
+<li id="zr-21"><a href="https://www.aiva.ai/pricing" target="_blank" rel="noopener">AIVA: cennik i licencje</a></li>
+<li id="zr-22"><a href="https://soundraw.io/pricing" target="_blank" rel="noopener">Soundraw: cennik</a></li>
+<li id="zr-23"><a href="https://soundraw.io/license" target="_blank" rel="noopener">Soundraw: licencja</a></li>
+<li id="zr-24"><a href="https://www.beatoven.ai/" target="_blank" rel="noopener">Beatoven.ai: FAQ</a></li>
+<li id="zr-25"><a href="https://www.prnewswire.com/news-releases/universal-music-group-and-udio-announce-udios-first-strategic-agreements-for-new-licensed-ai-music-creation-platform-302599129.html" target="_blank" rel="noopener">Universal Music Group i Udio: komunikat o umowie</a>, 29 października 2025</li>
+<li id="zr-26"><a href="https://www.digitalmusicnews.com/2025/10/31/udio-umg-deal-downloads-resumed-48-hours/" target="_blank" rel="noopener">Digital Music News: Udio przywraca pobieranie na 48 godzin</a>, 31 października 2025</li>
+<li id="zr-27"><a href="https://help.udio.com/en/articles/12683565" target="_blank" rel="noopener">Udio Help: pobieranie wyłączone</a>, 17 lutego 2026</li>
+<li id="zr-28"><a href="https://www.musicbusinessworldwide.com/udios-licensed-ai-music-app-will-be-called-starstruck-with-four-creation-modes-for-fans-report/" target="_blank" rel="noopener">Music Business Worldwide: licencjonowana aplikacja Udio „Starstruck”</a>, 25 maja 2026</li>
+<li id="zr-29"><a href="https://www.musicbusinessworldwide.com/warner-music-group-settles-with-suno-strikes-first-of-its-kind-deal-with-ai-song-generator/" target="_blank" rel="noopener">Music Business Worldwide: ugoda Warner Music Group z Suno</a>, 25 listopada 2025</li>
+<li id="zr-30"><a href="https://www.digitalmusicnews.com/2026/09/18/universal-music-suno-lawsuit-second/" target="_blank" rel="noopener">Digital Music News: drugi pozew Universal przeciw Suno</a>, 18 września 2026</li>
+<li id="zr-31"><a href="https://www.justiz.bayern.de/gerichte-und-behoerden/landgericht/muenchen-1/presse/2026/16.php" target="_blank" rel="noopener">Landgericht München I: komunikat w sprawie GEMA przeciw Suno (42 O 763/25)</a>, 31 lipca 2026</li>
+<li id="zr-32"><a href="https://variety.com/2026/music/news/umg-elevenlabs-ai-powered-music-platform-licensing-1236857240/" target="_blank" rel="noopener">Variety: Universal i ElevenLabs</a>, 10 września 2026</li>
+<li id="zr-33"><a href="https://elevenlabs.io/docs/overview/capabilities/music/best-practices" target="_blank" rel="noopener">ElevenLabs Docs: Music — dobre praktyki</a></li>
+<li id="zr-34"><a href="https://stability.ai/guides/stable-audio-3-prompt-guide" target="_blank" rel="noopener">Stability AI: przewodnik po promptach do Stable Audio 3</a></li>
+<li id="zr-35"><a href="https://generatornia.pl/piosenka-z-ai-po-polsku/" target="_blank" rel="noopener">Generatornia: piosenka z AI po polsku</a>, 8 października 2026</li>
+<li id="zr-36"><a href="https://promptowy.com/suno-ai-po-polsku/" target="_blank" rel="noopener">Promptowy: Suno AI po polsku</a>, 12 września 2026</li>
+<li id="zr-37"><a href="https://help.suno.com/en/articles/2425729" target="_blank" rel="noopener">Suno Help: utwory sprzed wykupienia planu</a></li>
+<li id="zr-38"><a href="https://help.suno.com/en/articles/9601665" target="_blank" rel="noopener">Suno Help: muzyka z Suno w filmie i telewizji</a></li>
+<li id="zr-39"><a href="https://eli.gov.pl/eli/DU/2025/24" target="_blank" rel="noopener">Ustawa o prawie autorskim i prawach pokrewnych, Dz.U. 2025 poz. 24 (tekst jednolity)</a></li>
+<li id="zr-40"><a href="https://zaiks.org.pl/artykuly/2024/maj/stanowisko-zaiks-u-w-kwestii-sztucznej-inteligencji" target="_blank" rel="noopener">ZAiKS: stanowisko w sprawie sztucznej inteligencji</a>, 2024</li>
+<li id="zr-41"><a href="https://www.eecpoland.eu/2026/pl/wiadomosci/to-nie-sa-utwory-zaiks-o-sztucznej-inteligencji-w-kulturze,5317.html" target="_blank" rel="noopener">EEC: „To nie są utwory” — ZAiKS o sztucznej inteligencji w kulturze</a>, 5 maja 2026</li>
+<li id="zr-42"><a href="https://legalblogs.wolterskluwer.com/copyright-blog/the-prompter-as-copyright-author-lessons-from-munich/" target="_blank" rel="noopener">Kluwer Copyright Blog: wyrok AG München 142 C 9786/25</a>, wyrok z 13 lutego 2026</li>
+<li id="zr-43"><a href="https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0066_en.pdf" target="_blank" rel="noopener">Parlament Europejski: rezolucja z 10 marca 2026 (TA-10-2026-0066)</a></li>
+<li id="zr-44"><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" target="_blank" rel="noopener">Rozporządzenie (UE) 2024/1689 (AI Act): art. 3 pkt 60, art. 50, art. 99</a></li>
+<li id="zr-45"><a href="https://eur-lex.europa.eu/eli/reg/2026/1744/oj" target="_blank" rel="noopener">Rozporządzenie (UE) 2026/1744 (omnibus cyfrowy)</a>, w mocy od 27 lipca 2026</li>
+<li id="zr-46"><a href="https://digital-strategy.ec.europa.eu/en/faqs/code-practice-transparency-ai-generated-content" target="_blank" rel="noopener">Komisja Europejska: kodeks postępowania dla treści z AI — pytania i odpowiedzi</a></li>
+<li id="zr-47"><a href="https://www.reedsmith.com/our-insights/blogs/viewpoints/102nbz0/transparency-obligations-for-ai-generated-content-the-code-of-practice-adequacy/" target="_blank" rel="noopener">Reed Smith: obowiązki przejrzystości dla treści z AI</a>, lipiec 2026</li>
+<li id="zr-48"><a href="https://eli.gov.pl/eli/DU/2026/1003" target="_blank" rel="noopener">Ustawa z 3 lipca 2026 r. o systemach sztucznej inteligencji, Dz.U. 2026 poz. 1003</a></li>
+<li id="zr-49"><a href="https://www.rp.pl/dobra-osobiste/art45484781-lektor-wygral-proces-o-reklame-z-glosem-sklonowanym-przez-ai" target="_blank" rel="noopener">Rzeczpospolita: lektor wygrał proces o reklamę z głosem sklonowanym przez AI</a>, 13 listopada 2026</li>
+<li id="zr-50"><a href="https://antyweb.pl/pierwszy-taki-wyrok-w-polsce-firma-zaplaci-za-glos-lektora-podrobiony-przez-ai-co-to-oznacza-dla-reklam-filmow-na-youtube-i-dubbingu" target="_blank" rel="noopener">Antyweb: pierwszy taki wyrok w Polsce — głos lektora podrobiony przez AI</a>, 21 listopada 2026</li>
+<li id="zr-51"><a href="https://support.google.com/youtube/answer/14328491" target="_blank" rel="noopener">YouTube Help: oznaczanie treści zmienionych lub syntetycznych</a></li>
+<li id="zr-52"><a href="https://support.google.com/youtube/answer/1311392" target="_blank" rel="noopener">YouTube Help: zasady zarabiania (treści nieautentyczne)</a>, zmiana z 15 lipca 2025</li>
+<li id="zr-53"><a href="https://support.google.com/youtube/answer/14151606" target="_blank" rel="noopener">YouTube Help: Dream Track</a></li>
+<li id="zr-54"><a href="https://completemusicupdate.com/youtube-to-let-video-creators-swap-out-content-id-tracks-for-royalty-free-ai-substitutes" target="_blank" rel="noopener">CMU: YouTube pozwoli podmieniać utwory z Content ID na zamienniki z AI</a>, 5 maja 2026</li>
+<li id="zr-55"><a href="https://newsroom.spotify.com/?p=36431" target="_blank" rel="noopener">Spotify Newsroom: ochrona artystów przed nadużyciami AI</a>, 25 września 2025</li>
+<li id="zr-56"><a href="https://www.musicbusinessworldwide.com/spotify-to-show-ai-tags-in-song-credits-where-artists-have-chosen-to-disclose-through-their-label-or-distributor/" target="_blank" rel="noopener">Music Business Worldwide: oznaczenia AI w opisach utworów na Spotify</a>, 23 kwietnia 2026</li>
+<li id="zr-57"><a href="https://newsroom.spotify.com/2026-08-11/ai-persona-badges-transparency/" target="_blank" rel="noopener">Spotify Newsroom: oznaczenia „AI Persona”</a>, 11 sierpnia 2026</li>
+</ol>
+</section>
+
+</div>
+</div>
+</section>
+
+<section class="section section--tight" id="rozmowa">
+<div class="container">
+<div class="cta-band">
+<div>
+<p class="eyebrow"><span class="rec-dot" aria-hidden="true"></span>Film, rolka, reklama</p>
+<h2>Muzyka to połowa <span class="it">filmu</span></h2>
+<p>Muzyki z AI nie sprzedajemy, ale filmy, rolki i reklamy to nasza praca. Napisz, co chcesz pokazać: zaproponujemy formę i muzykę, a potem przygotujemy wycenę.</p>
+</div>
+<div>
+<a class="cta-band__phone" href="tel:{{site.phone_href}}">{{site.phone}}</a>
+<p>{{site.hours}}</p>
+<div class="btn-row"><a class="btn btn--ink" href="kontakt.html#formularz">Napisz do nas{{icon name="arrow"}}</a><a class="btn btn--ghost" href="dla-firm.html">Oferta dla firm{{icon name="arrow"}}</a></div>
+</div>
+</div>
+</div>
+</section>

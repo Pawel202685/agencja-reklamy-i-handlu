@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Strona testowa — zachowania (main.js)</title>
+<!-- Strona testowa dla tools/browser-checks.js: wszystkie elementy, którymi steruje main.js.
+     <base> sprawia, że ścieżki działają tak jak na stronach w katalogu głównym. -->
+<base href="../../">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<main id="tresc">
+
+<section class="hero" id="hero" data-interval="900" data-video-test>
+  <div class="hero__media" aria-hidden="true">
+    <video class="hero__video" muted loop playsinline preload="none" data-src="assets/video/README.txt?film-testowy" aria-hidden="true"></video>
+    <div class="hero__slide is-active"><img src="assets/img/photos/sandomierz-z-drona-800.jpg" alt="" width="1920" height="1078" fetchpriority="high" decoding="async"></div>
+    <div class="hero__slide"><img src="assets/img/photos/wnetrze-sala-galerie-800.jpg" alt="" width="1150" height="840" loading="lazy" decoding="async"></div>
+    <div class="hero__slide"><img src="assets/img/photos/dron-07-800.jpg" alt="" width="1920" height="1279" loading="lazy" decoding="async"></div>
+  </div>
+  <div class="hero__ui" aria-hidden="true"><span class="hero__rec"><span class="rec-dot"></span>REC</span><span class="hero__tc">00:00:00:00</span></div>
+  <div class="container hero__content">
+    <h1>Strona testowa</h1>
+    <p class="hero__lead">Hero z trzema slajdami (zmiana co 0,9 s) i udawanym filmem w tle: plik tekstowy z assets/video/ nie odtworzy się, więc zostają slajdy, a na telefonie nie powinien się nawet wczytać.</p>
+    <div class="btn-row">
+      <a class="btn btn--rec" href="kontakt.html">Zamów wycenę</a>
+      <a class="btn btn--light" href="https://www.youtube.com/watch?v=5uKmi5SuaZA" data-yt-modal="5uKmi5SuaZA" data-title="Showreel">Showreel</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="film">
+  <div class="container">
+    <h2>Film po kliknięciu</h2>
+    <figure class="yt-card"><button type="button" class="yt" data-yt="IB8OJrPq42E" aria-label="Odtwórz film: Film testowy"><img src="https://i.ytimg.com/vi/IB8OJrPq42E/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt__play" aria-hidden="true"></span></button><figcaption><strong>Film testowy</strong><span>fasada YouTube</span></figcaption></figure>
+  </div>
+</section>
+
+<section class="section section--paper" id="realizacje">
+  <div class="container">
+    <h2>Filtry i podgląd zdjęć</h2>
+    <ul class="filters" role="list" aria-label="Pokaż realizacje">
+      <li><button type="button" data-filter="wszystko" aria-pressed="true">Wszystko</button></li>
+      <li><button type="button" data-filter="drony" aria-pressed="false">Drony</button></li>
+      <li><button type="button" data-filter="filmy" aria-pressed="false">Filmy</button></li>
+      <li><button type="button" data-filter="www" aria-pressed="false">WWW</button></li>
+    </ul>
+    <p class="note" data-filter-status aria-live="polite"></p>
+    <ul class="portfolio-grid" role="list" data-lightbox>
+      <li class="portfolio-item" data-cats="drony zdjecia"><a href="assets/img/photos/dron-pomost.jpg" data-caption="Pomost nad jeziorem — ujęcie z drona"><img src="assets/img/photos/dron-pomost-800.jpg" alt="Pomost nad jeziorem z lotu ptaka" width="1800" height="1199" loading="lazy" decoding="async"><span class="portfolio-item__cap">Pomost nad jeziorem — ujęcie z drona</span></a></li>
+      <li class="portfolio-item" data-cats="zdjecia"><a href="assets/img/photos/detal-telefon.jpg" data-caption="Detal produktu"><img src="assets/img/photos/detal-telefon-800.jpg" alt="Telefon na stole, zbliżenie" width="1800" height="1125" loading="lazy" decoding="async"><span class="portfolio-item__cap">Detal produktu</span></a></li>
+      <li class="portfolio-item" data-cats="drony"><a href="assets/img/photos/dron-jezioro.jpg" data-caption="Jezioro z lotu ptaka"><img src="assets/img/photos/dron-jezioro-800.jpg" alt="Jezioro i las z drona" width="1800" height="1207" loading="lazy" decoding="async"><span class="portfolio-item__cap">Jezioro z lotu ptaka</span></a></li>
+      <li class="portfolio-item portfolio-item--video" data-cats="filmy"><figure class="yt-card"><button type="button" class="yt" data-yt="zwTnBG8vDq8" aria-label="Odtwórz film: Film w siatce"><img src="https://i.ytimg.com/vi/zwTnBG8vDq8/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="yt__play" aria-hidden="true"></span></button><figcaption><strong>Film w siatce</strong></figcaption></figure></li>
+      <li class="portfolio-item" data-cats="drony zdjecia"><a href="assets/img/photos/dron-10.jpg" data-caption="Pałac i miasto z drona"><img src="assets/img/photos/dron-10-800.jpg" alt="Pałac i zabudowa miasta z lotu ptaka" width="1920" height="1439" loading="lazy" decoding="async"><span class="portfolio-item__cap">Pałac i miasto z drona</span></a></li>
+      <li class="portfolio-item portfolio-item--www" data-cats="www"><a class="browser" href="https://www.djmm.pl/" target="_blank" rel="noopener"><span class="browser__bar"><span class="browser__url">djmm.pl</span></span><span class="browser__shot"><img class="browser__img" src="assets/img/web/djmm-800.jpg" alt="Strona djmm.pl" width="1920" height="1200" loading="lazy" decoding="async"></span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="karty">
+  <div class="container grid-3">
+    <article class="card reveal"><h3>Karta 1</h3><p>Pojawia się przy przewijaniu.</p></article>
+    <article class="card reveal" style="--d:1"><h3>Karta 2</h3><p>Z opóźnieniem.</p></article>
+    <article class="card reveal" style="--d:2"><h3>Karta 3</h3><p>Z większym opóźnieniem.</p></article>
+  </div>
+</section>
+
+<section class="section section--white" id="poradnik">
+  <div class="container article">
+    <nav class="toc" aria-label="Spis treści">
+      <p class="toc__title">Spis treści</p>
+      <ol>
+        <li><a href="#test-a">Sekcja A</a></li>
+        <li><a href="#test-b">Sekcja B</a></li>
+        <li><a href="#test-c">Sekcja C</a></li>
+      </ol>
+    </nav>
+    <div class="prose">
+      <section id="test-a" style="min-height:110vh"><h2>Sekcja A</h2><p>Treść sekcji A.</p>
+        <div class="prompt"><span class="prompt__label">Prompt</span><pre id="prompt-1">upbeat polish pop, 120 bpm, warm female vocal</pre><button type="button" class="prompt__copy" data-copy="prompt-1">Kopiuj</button></div>
+      </section>
+      <section id="test-b" style="min-height:110vh"><h2>Sekcja B</h2><p>Treść sekcji B.</p></section>
+      <section id="test-c" style="min-height:110vh"><h2>Sekcja C</h2><p>Treść sekcji C.</p></section>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark" id="formularz">
+  <div class="container container--narrow">
+    <h2>Formularz</h2>
+    <form class="form" data-mailto="kontakt@pawelstec.eu">
+      <div class="form__row form__row--2">
+        <label><span>Imię i nazwisko <span class="req">*</span></span><input name="name" autocomplete="name" required></label>
+        <label><span>E-mail <span class="req">*</span></span><input name="email" type="email" autocomplete="email" required></label>
+      </div>
+      <div class="form__row form__row--2">
+        <label>Telefon<input name="phone" type="tel" autocomplete="tel"></label>
+        <label>Usługa<select name="service"><option value="">— wybierz —</option><option>Filmy dla firm</option><option>Drony</option></select></label>
+      </div>
+      <label>Termin<input name="date" type="date"></label>
+      <label><span>Wiadomość <span class="req">*</span></span><textarea name="message" required></textarea></label>
+      <button class="btn btn--rec" type="submit">Wyślij zapytanie</button>
+      <p class="form__status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer"><div class="container"><p>© <span data-year>2000</span> strona testowa</p></div></footer>
+</body>
+</html>

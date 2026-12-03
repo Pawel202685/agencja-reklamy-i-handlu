@@ -1,0 +1,60 @@
+<section class="page-hero" id="start">
+{{logo class="page-hero__mark"}}
+<div class="container page-hero__grid">
+<div>
+<nav aria-label="Ścieżka"><ol class="crumbs"><li><a href="index.html">Start</a></li><li aria-current="page">Realizacje</li></ol></nav>
+<p class="eyebrow"><span class="rec-dot" aria-hidden="true"></span>Realizacje</p>
+<h1>Zobacz, co <span class="it">zrobiliśmy</span></h1>
+<p class="lead">Filmy dla firm, rolki, wydarzenia, ujęcia z drona, śluby, zdjęcia, grafika i strony WWW w jednym miejscu. Wybierz kategorię, a zdjęcie otwórz na pełnym ekranie.</p>
+<div class="btn-row">
+<a class="btn btn--rec" href="#portfolio">{{icon name="grid"}}Przeglądaj realizacje</a>
+<a class="btn btn--ghost" href="kontakt.html#formularz">Zapytaj o wycenę{{icon name="arrow"}}</a>
+</div>
+</div>
+<div class="page-hero__aside">{{mascot variant="aparat" lines="Hau! Tu jest wszystko, co zrobiliśmy. Prawie jak moja kolekcja patyków.|Kliknij zdjęcie — otworzy się na cały ekran. Strzałkami przejdziesz dalej.|Filtry sprawdzone. Najpierw nosem, potem łapą."}}</div>
+</div>
+</section>
+
+<section class="section" id="portfolio">
+<div class="container">
+<div class="section__head section__head--row">
+<div>
+<p class="eyebrow">Portfolio</p>
+<h2>Filmy, zdjęcia, grafika <span class="it">i strony</span></h2>
+<p class="lead">Filmy włączają się po kliknięciu, a zrzuty stron otwierają je w nowej karcie. Projekty graficzne to przykłady w barwach naszej agencji.</p>
+</div>
+<p class="filters__status" data-filter-status aria-live="polite"></p>
+</div>
+<ul class="filters" aria-label="Pokaż realizacje z kategorii">
+<li><button type="button" data-filter="wszystko" aria-pressed="true">{{icon name="grid"}}Wszystko</button></li>
+<li><button type="button" data-filter="filmy" aria-pressed="false">{{icon name="film"}}Filmy dla firm</button></li>
+<li><button type="button" data-filter="rolki" aria-pressed="false">{{icon name="reel"}}Rolki</button></li>
+<li><button type="button" data-filter="wydarzenia" aria-pressed="false">{{icon name="mic"}}Wydarzenia</button></li>
+<li><button type="button" data-filter="drony" aria-pressed="false">{{icon name="drone"}}Drony</button></li>
+<li><button type="button" data-filter="sluby" aria-pressed="false">{{icon name="rings"}}Śluby</button></li>
+<li><button type="button" data-filter="zdjecia" aria-pressed="false">{{icon name="camera"}}Zdjęcia</button></li>
+<li><button type="button" data-filter="grafika" aria-pressed="false">{{icon name="pen"}}Grafika</button></li>
+<li><button type="button" data-filter="www" aria-pressed="false">{{icon name="web"}}Strony WWW</button></li>
+</ul>
+{{portfolio}}
+<p class="filters__empty" data-filter-empty hidden>W tej kategorii nie ma jeszcze realizacji.</p>
+<p class="mt-l"><a class="link-arrow" href="{{site.youtube}}" target="_blank" rel="noopener">Wszystkie filmy na kanale YouTube{{icon name="external"}}</a></p>
+</div>
+</section>
+
+<section class="section section--tight" id="wycena">
+<div class="container">
+<div class="cta-band">
+<div>
+<p class="eyebrow"><span class="rec-dot" aria-hidden="true"></span>Wycena</p>
+<h2>Chcesz coś <span class="it">podobnego</span>?</h2>
+<p>Napisz, co chcesz pokazać: firmę, produkt, wydarzenie albo miejsce z lotu ptaka. Zaproponujemy formę i przygotujemy wycenę.</p>
+</div>
+<div>
+<a class="cta-band__phone" href="tel:{{site.phone_href}}">{{site.phone}}</a>
+<p>{{site.hours}}</p>
+<div class="btn-row"><a class="btn btn--ink" href="kontakt.html#formularz">Napisz do nas{{icon name="arrow"}}</a><a class="btn btn--ghost" href="mailto:{{site.email}}">{{icon name="mail"}}E-mail</a></div>
+</div>
+</div>
+</div>
+</section>

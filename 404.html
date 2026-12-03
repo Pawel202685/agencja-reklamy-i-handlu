@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<!-- Źródło: src/404.html · złożone przez tools/build.py (ręcznych zmian w tym pliku generator nie nadpisze) -->
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+/* GitHub Pages pokazuje tę stronę pod każdym błędnym adresem, także w podkatalogu (np. /oferta/stara/),
+   więc adresy względne liczymy od katalogu głównego witryny: na własnej domenie „/”,
+   na nazwa.github.io/repozytorium/ — „/repozytorium/”. Otwarta z dysku (file://) działa bez tego. */
+(function () {
+  var l = window.location, base = '/';
+  if (l.protocol === 'file:') return;
+  if (/\.github\.io$/i.test(l.hostname)) {
+    var first = l.pathname.split('/')[1];
+    if (first) base = '/' + first + '/';
+  }
+  var el = document.createElement('base');
+  el.href = base;
+  document.head.appendChild(el);
+})();
+</script>
+<title>Nie ma takiej strony (404) | Agencja Reklamy i Handlu</title>
+<meta name="description" content="Nie ma takiej strony. Wróć na stronę główną albo napisz do nas.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0F0E0D">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&amp;family=Instrument+Serif:ital@0;1&amp;family=Manrope:wght@400..700&amp;display=swap">
+<style>
+/* Strona jest samodzielna: kolory i maskotka pochodzą z assets/css/style.css (wklejone przez build.py). */
+:root {
+  --ink: #0F0E0D;
+  --ink-2: #1A1918;
+  --ink-3: #26241F;
+  --paper: #F4F1EC;
+  --paper-2: #EAE5DD;
+  --white: #FFFFFF;
+  --rec: #FF4D2E;        /* kształty, przyciski z ciemnym tekstem, tekst na ciemnym */
+  --rec-deep: #C2341A;   /* tekst akcentu na jasnym tle */
+  --rec-soft: #FF8A70;   /* kursywa na ciemnym tle */
+  --gold: #C9A46A;       /* tylko nagrody, śluby, logo w stopce */
+  --muted: #5A5650;
+  --muted-dark: rgba(244, 241, 236, .72);
+  --line: rgba(15, 14, 13, .1);
+  --line-dark: rgba(244, 241, 236, .12);
+  --font-head: "Bricolage Grotesque", "Arial Narrow", system-ui, sans-serif;
+  --font-it: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --font-body: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --gutter: clamp(18px, 4.5vw, 44px);
+  --max: 1240px;
+  --r: 14px;
+  --r-lg: 22px;
+  --r-xl: 30px;
+  --header-h: 68px;
+  --ease: cubic-bezier(.2, .7, .1, 1);
+  --shadow: 0 1px 2px rgba(15, 14, 13, .06), 0 14px 34px -14px rgba(15, 14, 13, .22);
+  --shadow-lg: 0 34px 70px -32px rgba(15, 14, 13, .5);
+  --grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .6 0'/></filter><rect width='100%25' height='100%25' filter='url(%23g)'/></svg>");
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  display: grid; place-items: center; min-height: 100vh; min-height: 100svh; margin: 0; padding: 28px var(--gutter) 40px;
+  background: var(--ink); color: var(--paper); font: 400 1.05rem/1.6 var(--font-body); text-align: center;
+}
+a { color: inherit; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--rec); outline-offset: 3px; }
+.nf { width: min(100%, 640px); }
+.brand { display: inline-flex; align-items: center; gap: 12px; color: inherit; text-align: left; text-decoration: none; }
+.brand__mark { flex: none; width: 42px; height: 42px; stroke-width: 3.6; }
+.brand__name { display: grid; font: 700 .9rem/1.12 var(--font-head); letter-spacing: -.01em; }
+.brand__l1, .brand__l2 { display: block; white-space: nowrap; }
+.brand__mobilna { font-family: var(--font-it); font-style: italic; font-weight: 400; font-size: 1.14em; color: var(--rec-soft); }
+.nf .mascot { --mascot-w: 210px; margin-top: 76px; }
+.eyebrow { margin: 14px 0 8px; font: 700 .78rem/1.3 var(--font-body); letter-spacing: .18em; text-transform: uppercase; color: var(--rec); }
+h1 { margin: 0 0 14px; font: 800 clamp(2.2rem, 8vw, 3.6rem)/1.02 var(--font-head); letter-spacing: -.02em; }
+.it { font-family: var(--font-it); font-style: italic; font-weight: 400; letter-spacing: 0; color: var(--rec-soft); }
+.nf__lead { max-width: 32em; margin: 0 auto 26px; color: var(--muted-dark); }
+.nf__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 14px 26px;
+  border: 1.5px solid transparent; border-radius: 999px; font: 700 1rem/1.2 var(--font-body); text-decoration: none;
+  transition: transform .2s var(--ease), background-color .2s;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn--rec { background: var(--rec); color: var(--ink); }
+.btn--ghost { border-color: rgba(244, 241, 236, .35); color: var(--paper); }
+.btn--ghost:hover { background: rgba(244, 241, 236, .08); }
+.nf__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; margin: 32px 0 0; padding: 22px 0 0; border-top: 1px solid var(--line-dark); list-style: none; font-weight: 600; }
+.nf__links a { color: var(--muted-dark); text-decoration: none; }
+.nf__links a:hover { color: var(--paper); text-decoration: underline; }
+.nf__phone { margin: 18px 0 0; font-size: .95rem; color: var(--muted-dark); }
+.nf__phone a { color: var(--paper); font-weight: 700; white-space: nowrap; }
+/* --- maskotka ------------------------------------------------------------------------------------ */
+.mascot { --fur: #C8763A; --fur-dark: #8E4A1F; --fur-light: #E8A86C; position: relative; width: min(100%, var(--mascot-w, 240px)); margin-inline: auto; }
+.mascot__btn { display: block; width: 100%; padding: 0; border: 0; border-radius: 30px; background: none; -webkit-tap-highlight-color: transparent; }
+.mascot svg { width: 100%; height: auto; overflow: visible; }
+.speech {
+  position: absolute; left: 0; right: 0; bottom: calc(100% + 6px); z-index: 5; width: fit-content; max-width: 100%; margin: 0 auto;
+  padding: 12px 16px; border-radius: 18px; background: var(--white); color: var(--ink); text-align: center;
+  font: 600 .95rem/1.35 var(--font-body); box-shadow: 0 18px 40px -16px rgba(0, 0, 0, .45);
+  opacity: 0; transform: translateY(8px) scale(.96); transform-origin: 50% 100%; transition: opacity .25s, transform .3s var(--ease); pointer-events: none;
+}
+.speech::after { content: ""; position: absolute; left: 50%; bottom: -8px; margin-left: -9px; border-style: solid; border-width: 9px 9px 0; border-color: var(--white) transparent transparent; }
+.speech.is-visible { opacity: 1; transform: none; }
+.mascot__btn { cursor: pointer; }
+.mascot__btn:focus-visible { outline: 3px solid var(--rec); outline-offset: 6px; }
+.mascot svg { stroke-linecap: round; stroke-linejoin: round; }
+.mascot .m-fur { fill: var(--fur); }
+.mascot .m-fur-d { fill: var(--fur-dark); }
+.mascot .m-fur-l { fill: var(--fur-light); }
+.mascot .m-soft { opacity: .55; }
+.mascot .m-ink { fill: var(--ink); }
+.mascot .m-ink-2 { fill: #34302C; }
+.mascot .m-white, .mascot .m-flash { fill: #fff; }
+.mascot .m-shine { opacity: .55; }
+.mascot .m-rec { fill: var(--rec); }
+.mascot .m-gold { fill: var(--gold); }
+.mascot .m-gold-d { fill: #A8844D; }
+.mascot .m-pink { fill: #E8707A; }
+.mascot .m-blush { fill: #E8707A; opacity: .3; }
+.mascot .m-glass { fill: #2C3E50; }
+.mascot .m-glass-2 { fill: #4A6A86; }
+.mascot .m-ring { fill: #26231F; stroke: #4A4540; stroke-width: 3; }
+.mascot .m-visor { fill: #3B2A4A; }
+.mascot .m-stick { fill: #8A847C; }
+.mascot .m-screen { fill: #6FB3E0; }
+.mascot .m-prop { fill: rgba(15, 14, 13, .5); }
+.mascot .m-paper, .mascot .m-env { fill: var(--white); stroke: var(--ink); stroke-width: 3; }
+.mascot .m-bag { fill: #EAD9BD; stroke: var(--ink); stroke-width: 3; }
+.mascot .m-base { fill: #C8C2B8; stroke: var(--ink); stroke-width: 3; }
+.mascot .m-display { fill: var(--paper); }
+.mascot .m-site { fill: var(--ink); opacity: .75; }
+.mascot .m-site-img { fill: #C9C2B6; }
+.mascot .m-wood { fill: #EBC9A0; }
+.mascot .m-metal { fill: #B9B3AA; }
+.mascot .m-velvet { fill: var(--rec-deep); }
+.mascot .m-line { fill: none; stroke: var(--ink); stroke-width: 3; }
+.mascot .m-frame { fill: none; stroke: var(--ink); stroke-width: 4; }
+.mascot .m-lens { fill: rgba(255, 255, 255, .16); stroke: var(--ink); stroke-width: 4; }
+.mascot .m-glint { fill: none; stroke: #fff; stroke-width: 2.2; opacity: .8; }
+.mascot .m-strap { fill: none; stroke: var(--ink); stroke-width: 4; }
+.mascot .m-band { fill: none; stroke: var(--ink); stroke-width: 9; }
+.mascot .m-cup, .mascot .m-sketch { fill: none; stroke: var(--rec); stroke-width: 2.5; }
+.mascot .m-q { fill: none; stroke: var(--rec); stroke-width: 4.5; }
+.mascot .m-brow { fill: none; stroke: var(--fur-dark); stroke-width: 4; }
+.mascot .m-toe { fill: none; stroke: var(--fur-dark); stroke-width: 2.4; }
+.mascot .m-curl { fill: none; stroke: var(--fur); stroke-width: 2.6; opacity: .8; }
+.mascot .m-tongue { fill: none; stroke: #C4505B; stroke-width: 1.6; }
+.mascot .m-pencil-line { fill: none; stroke: var(--rec-deep); stroke-width: 1.5; }
+.mascot .m-spark { fill: none; stroke: var(--gold); stroke-width: 2.4; }
+.mascot .m-ring-gold { fill: none; stroke: var(--gold); stroke-width: 3; }
+/* mruganie, uszy, głowa, rekwizyty w ruchu (wyłączane przez prefers-reduced-motion niżej) */
+.mascot__eyes { transform-box: fill-box; transform-origin: center; animation: mascot-blink 5.5s var(--blink-delay, 0s) infinite; }
+@keyframes mascot-blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.08); } }
+.mascot__ear, .mascot__twitch { transform-box: fill-box; }
+.mascot__ear { transition: transform .45s var(--ease); }
+.mascot__ear--l, .mascot__ear--l .mascot__twitch { transform-origin: 75% 4%; }
+.mascot__ear--r, .mascot__ear--r .mascot__twitch { transform-origin: 25% 4%; }
+.mascot__ear--r .mascot__twitch { animation: mascot-twitch 6.5s 1.5s infinite; }
+@keyframes mascot-twitch { 0%, 88%, 100% { transform: none; } 91% { transform: rotate(-9deg); } 94% { transform: rotate(3deg); } 97% { transform: rotate(-4deg); } }
+.mascot__btn:hover .mascot__ear--l, .mascot__btn:focus-visible .mascot__ear--l, .mascot.is-talking .mascot__ear--l { transform: rotate(10deg); }
+.mascot__btn:hover .mascot__ear--r, .mascot__btn:focus-visible .mascot__ear--r, .mascot.is-talking .mascot__ear--r { transform: rotate(-10deg); }
+.mascot__head { transform-box: view-box; transform-origin: 120px 168px; }
+.mascot.is-talking .mascot__head { animation: mascot-tilt .7s var(--ease); }
+@keyframes mascot-tilt { 30% { transform: rotate(-7deg); } 65% { transform: rotate(4deg); } }
+.mascot[data-mascot="muzyka"] .mascot__head { animation: mascot-bob .9s ease-in-out infinite; }
+@keyframes mascot-bob { 50% { transform: translateY(3px) rotate(-2.5deg); } }
+.mascot__spin { transform-box: fill-box; transform-origin: center; animation: mascot-spin .16s linear infinite; }
+@keyframes mascot-spin { 50% { transform: scaleX(.15); } }
+.mascot__hover { animation: mascot-hover 2.6s ease-in-out infinite; }
+@keyframes mascot-hover { 50% { transform: translateY(-6px); } }
+.mascot__float { animation: mascot-float 3.2s ease-in-out infinite; }
+@keyframes mascot-float { 0% { transform: translateY(8px); opacity: 0; } 25%, 70% { opacity: 1; } 100% { transform: translateY(-24px); opacity: 0; } }
+.mascot__rec { animation: rec-pulse 1.6s infinite; }
+.mascot__flash { opacity: 0; transform-box: fill-box; transform-origin: center; }
+.mascot.is-talking .mascot__flash { animation: mascot-flash .6s ease-out; }
+@keyframes mascot-flash { 15% { opacity: 1; transform: scale(1.25); } 100% { opacity: 0; transform: scale(.6); } }
+/* --- ograniczenie ruchu ---------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; transition-delay: 0s !important; }
+  .js .reveal { opacity: 1; transform: none; }
+  .hero__slide img, .page-hero__bg img, .marquee__track, .rec-dot,
+  .section--dark::before, .hero::before, .page-hero::before, .site-footer::before { animation: none !important; }
+  .hero__slide img { transform: none; }
+}
+</style>
+<script src="assets/js/mascot.js" defer></script>
+</head>
+<body>
+<main class="nf">
+<a class="brand" href="index.html"><svg class="brand__mark" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3"><circle cx="60" cy="60" r="52"/><path d="M17.1 30.6v18.3M9.2 48.9h20"/><path d="M29.2 83.7V19.1h21.2v39.4"/><path d="M13.7 83.7h24.8"/><path d="M29.2 101.9l21.2-21.5v30.7"/><path d="M38.5 83.7V58.5H60V112"/><path d="M50.4 42.6l9.1-5.6 9.3 5.6"/><path d="M68.8 111.3V33.2h30.3v61.1"/><path d="M82.7 106.8V76.7h16.4"/><path d="M84.7 14.2v19"/><path d="M99.1 68.6l11.3 4.3"/></svg><span class="brand__name"><span class="brand__l1"><span class="brand__mobilna">Mobilna</span> Agencja</span> <span class="brand__l2">Reklamy i&nbsp;Handlu</span></span></a>
+<div class="mascot" data-mascot="zdziwiony" data-lines="Hau? Szukałem tej strony pod kanapą. Nie ma.|Zgubiła się jak piłka w krzakach.|Na stronie głównej wszystko leży na swoim miejscu. Sprawdzałem."></div>
+<p class="eyebrow">Błąd 404</p>
+<h1>Hau! Tej strony <span class="it">nie&nbsp;ma</span></h1>
+<p class="nf__lead">Adres mógł się zmienić albo w linku jest literówka. Zacznij od strony głównej albo wybierz, czego szukasz.</p>
+<div class="nf__actions">
+<a class="btn btn--rec" href="index.html">Strona główna</a>
+<a class="btn btn--ghost" href="kontakt.html">Kontakt i wycena</a>
+</div>
+<ul class="nf__links">
+<li><a href="dla-firm.html">Dla firm</a></li>
+<li><a href="drony.html">Drony</a></li>
+<li><a href="grafika.html">Grafika i druk</a></li>
+<li><a href="strony-www.html">Strony WWW</a></li>
+<li><a href="realizacje.html">Realizacje</a></li>
+<li><a href="poradnik.html">Poradnik</a></li>
+</ul>
+<p class="nf__phone">Wolisz zadzwonić? <a href="tel:+48608751340">608 751 340</a>, pn–pt 9:00–17:00</p>
+</main>
+</body>
+</html>

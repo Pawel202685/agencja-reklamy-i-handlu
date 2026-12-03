@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Strona testowa — maskotka (wszystkie warianty)</title>
+<!-- Strona testowa dla mascot.js: wszystkie warianty obok siebie (tools/browser-checks.js → mascotRenders). -->
+<base href="../../">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/mascot.js" defer></script>
+<style>
+  .fixture-grid { display: grid; gap: 64px 28px; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); padding-top: 90px; }
+  .fixture-grid figure { margin: 0; text-align: center; }
+  .fixture-grid figcaption { margin-top: 8px; font-weight: 700; }
+  .fixture-dark { background: var(--ink); color: var(--paper); }
+</style>
+</head>
+<body>
+<main id="tresc" class="section">
+  <div class="container">
+    <h1>Maskotka — wszystkie warianty</h1>
+    <div class="fixture-grid">
+      <figure><div class="mascot" data-mascot="aparat" data-lines="Uśmiech! Kadr gotowy.|Psst… przycisk „Wycena” jest na górze."></div><figcaption>aparat</figcaption></figure>
+      <figure><div class="mascot" data-mascot="drony" data-lines="Lecę! Ale nie nad tłumem."></div><figcaption>drony</figcaption></figure>
+      <figure><div class="mascot" data-mascot="grafika" data-lines=""></div><figcaption>grafika</figcaption></figure>
+      <figure><div class="mascot" data-mascot="www" data-lines=""></div><figcaption>www</figcaption></figure>
+      <figure><div class="mascot" data-mascot="handel" data-lines=""></div><figcaption>handel</figcaption></figure>
+      <figure><div class="mascot" data-mascot="sluby" data-lines=""></div><figcaption>sluby</figcaption></figure>
+      <figure><div class="mascot" data-mascot="muzyka" data-lines=""></div><figcaption>muzyka</figcaption></figure>
+      <figure><div class="mascot" data-mascot="kontakt" data-lines=""></div><figcaption>kontakt</figcaption></figure>
+      <figure><div class="mascot" data-mascot="zdziwiony" data-lines=""></div><figcaption>zdziwiony</figcaption></figure>
+      <figure class="fixture-dark"><div class="mascot" data-mascot="aparat" data-lines="Na ciemnym tle też mnie widać." style="--fur:#3A2A22;--fur-dark:#1E1410;--fur-light:#6B5246"></div><figcaption>aparat · inne umaszczenie, ciemne tło</figcaption></figure>
+    </div>
+  </div>
+</main>
+</body>
+</html>

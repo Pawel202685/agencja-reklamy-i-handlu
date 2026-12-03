@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Złożone przez tools/build.py z listy PAGES w tools/site_data.py -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://agencjareklamyihandlu.pl/</loc></url>
+  <url><loc>https://agencjareklamyihandlu.pl/dla-firm.html</loc></url>
+  <url><loc>https://agencjareklamyihandlu.pl/drony.html</loc></url>
+  <url><loc>https://agencjareklamyihandlu.pl/grafika.html</loc></url>
+  <url><loc>https://agencjareklamyihandlu.pl/strony-www.html</loc></url>
+  <url><loc>https://agencjareklamyihandlu.pl/handel.html</loc></url>
+  <url><loc>https://agencjareklamyihandlu.pl/sluby.html</loc></url>
+  <url><loc>https://agencjareklamyihandlu.pl/realizacje.html</loc></url>
+  <url><loc>https://agencjareklamyihandlu.pl/o-nas.html</loc></url>
+  <url><loc>https://agencjareklamyihandlu.pl/poradnik.html</loc></url>
+  <url><loc>https://agencjareklamyihandlu.pl/kontakt.html</loc></url>
+</urlset>

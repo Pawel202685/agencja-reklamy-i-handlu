@@ -1,0 +1,125 @@
+<section class="page-hero" id="start">
+{{logo class="page-hero__mark"}}
+<div class="container page-hero__grid">
+<div>
+<nav aria-label="Ścieżka"><ol class="crumbs"><li><a href="index.html">Start</a></li><li aria-current="page">Kontakt</li></ol></nav>
+<p class="eyebrow"><span class="rec-dot" aria-hidden="true"></span>Kontakt i wycena</p>
+<h1>Napisz albo <span class="it">zadzwoń</span></h1>
+<p class="lead">Powiedz, czego potrzebujesz: film, rolki, zdjęcia, ujęcia z drona, grafikę albo stronę WWW. Odpowiemy z propozycją formy i przygotujemy wycenę.</p>
+<div class="btn-row">
+<a class="btn btn--rec" href="#formularz">Wypełnij formularz{{icon name="arrow"}}</a>
+<a class="btn btn--ghost" href="tel:{{site.phone_href}}">{{icon name="phone"}}{{site.phone}}</a>
+</div>
+</div>
+<div class="page-hero__aside">{{mascot variant="kontakt" lines="Hau! Wiadomość dostarczę osobiście. W zębach.|Telefon odbierają ludzie. Ja tylko merdam.|Napisz, co mamy nakręcić. Ja już szukam smyczy."}}</div>
+</div>
+</section>
+
+<section class="section section--tight" id="szybki-kontakt">
+<div class="container">
+<h2 class="visually-hidden">Szybki kontakt</h2>
+<ul class="grid-3 contact-cards" role="list">
+<li class="card reveal"><span class="card__icon">{{icon name="phone"}}</span><h3>Telefon</h3><a class="contact-cards__big" href="tel:{{site.phone_href}}">{{site.phone}}</a><p>{{site.hours}}</p></li>
+<li class="card reveal" style="--d:1"><span class="card__icon">{{icon name="mail"}}</span><h3>E-mail</h3><a class="contact-cards__big" href="mailto:{{site.email}}">{{site.email}}</a><p>Opisz, co ma powstać — odpiszemy z propozycją.</p></li>
+<li class="card reveal" style="--d:2"><span class="card__icon">{{icon name="pin"}}</span><h3>Spotkania</h3><p class="contact-cards__big">Skowierzyn, Podkarpacie</p><p>Po wcześniejszym umówieniu. Najczęściej to my przyjeżdżamy do Ciebie.</p></li>
+</ul>
+</div>
+</section>
+
+<section class="section section--sand" id="formularz">
+<div class="container split split--top">
+<div>
+<div class="section__head">
+<p class="eyebrow">Formularz</p>
+<h2>Opowiedz nam <span class="it">o projekcie</span></h2>
+<p class="lead">Wypełnij pola, a przycisk przygotuje gotową wiadomość w Twoim programie pocztowym — wystarczy ją wysłać.</p>
+</div>
+<h3>Co warto napisać</h3>
+<ul class="list-check">
+<li>co ma powstać: film, rolki, zdjęcia, ujęcia z drona, grafika albo strona,</li>
+<li>termin i miejsce, a przy wydarzeniu także godziny,</li>
+<li>gdzie materiał będzie pokazany: strona, media społecznościowe, ekran na targach, druk,</li>
+<li>linki do przykładów, które Ci się podobają.</li>
+</ul>
+<p class="note">Formularz nie wysyła niczego na serwer i nie zapisuje Twoich danych: tylko otwiera program pocztowy. Wolisz bez formularza? Napisz na <a href="mailto:{{site.email}}">{{site.email}}</a>.</p>
+</div>
+<div class="card">
+<form class="form" data-mailto="{{site.email}}">
+<div class="form__row form__row--2">
+<label><span>Imię i nazwisko <span class="req">*</span></span><input name="name" autocomplete="name" required></label>
+<label><span>E-mail <span class="req">*</span></span><input name="email" type="email" autocomplete="email" required></label>
+</div>
+<div class="form__row form__row--2">
+<label><span>Telefon</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel"></label>
+<label><span>Termin, jeśli znany</span><input name="date" type="date"></label>
+</div>
+<label><span>Usługa</span><select name="service">
+<option value="">Wybierz albo zostaw puste</option>
+<option>Film reklamowy lub rolki</option>
+<option>Zdjęcia dla firmy</option>
+<option>Wydarzenie lub koncert</option>
+<option>Ujęcia z drona</option>
+<option>Grafika i druk</option>
+<option>Strona WWW</option>
+<option>Sprzęt Apple lub fotoprodukty</option>
+<option>Ślub</option>
+<option>Coś innego</option>
+</select></label>
+<label><span>Wiadomość <span class="req">*</span></span><textarea name="message" rows="6" required placeholder="Co mamy nakręcić, sfotografować albo zaprojektować?"></textarea></label>
+<button class="btn btn--ink" type="submit">Przygotuj wiadomość{{icon name="arrow"}}</button>
+<p class="form__note">Pola z <span class="req">*</span> są wymagane. Przycisk otworzy Twój program pocztowy z gotową wiadomością.</p>
+<p class="form__status" role="status" aria-live="polite"></p>
+</form>
+</div>
+</div>
+</section>
+
+<section class="section" id="dane">
+<div class="container">
+<div class="section__head">
+<p class="eyebrow">Dane firmy</p>
+<h2>Kim jesteśmy <span class="it">formalnie</span></h2>
+<p class="lead">Dane z rejestru CEIDG — przydadzą się do zamówienia i faktury.</p>
+</div>
+<div class="grid-2">
+<div class="card">
+<h3>Firma</h3>
+<dl class="specs">
+<div><dt>Nazwa</dt><dd>{{site.name_full}}</dd></div>
+<div><dt>Adres</dt><dd>{{site.street}}, {{site.postal}} {{site.city}}</dd></div>
+<div><dt>NIP</dt><dd>{{site.nip}}</dd></div>
+<div><dt>REGON</dt><dd>{{site.regon}}</dd></div>
+<div><dt>Działamy od</dt><dd>{{site.since}}</dd></div>
+</dl>
+</div>
+<div class="card">
+<h3>Kontakt</h3>
+<dl class="specs">
+<div><dt>Telefon</dt><dd><a href="tel:{{site.phone_href}}">{{site.phone}}</a></dd></div>
+<div><dt>Godziny</dt><dd>{{site.hours}}</dd></div>
+<div><dt>E-mail</dt><dd><a href="mailto:{{site.email}}">{{site.email}}</a></dd></div>
+<div><dt>Spotkania</dt><dd>po wcześniejszym umówieniu</dd></div>
+</dl>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section section--sand" id="obszar">
+<div class="container split">
+<div>
+<p class="eyebrow">Obszar działania</p>
+<h2>„Mobilna” mamy <span class="it">w nazwie</span></h2>
+<p class="lead">Bazę mamy w Skowierzynie na Podkarpaciu. Najczęściej pracujemy w okolicy Sandomierza, Stalowej Woli i Tarnobrzega, a także w Rzeszowie, Krakowie, Kielcach, Lublinie i Warszawie.</p>
+<p>Dojeżdżamy w całej Polsce i za granicę. Koszt dojazdu ustalamy indywidualnie.</p>
+</div>
+<div>
+<div class="map">
+<button class="map__load" type="button" data-map="https://www.openstreetmap.org/export/embed.html?bbox=21.55%2C50.45%2C22.25%2C50.80&amp;layer=mapnik" data-map-title="Mapa okolicy: Sandomierz, Tarnobrzeg i Stalowa Wola">{{icon name="map"}}<strong>Pokaż mapę okolicy</strong><span>Sandomierz · Tarnobrzeg · Stalowa Wola</span></button>
+</div>
+<p class="note">Mapa wczytuje się z OpenStreetMap dopiero po kliknięciu. <a href="https://www.openstreetmap.org/#map=10/50.625/21.900" target="_blank" rel="noopener">Otwórz w nowej karcie</a></p>
+</div>
+</div>
+</section>
+
+{{jsonld}}
